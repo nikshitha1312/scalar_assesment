@@ -236,4 +236,5 @@ This project is created for the Research Scientist Internship assignment.
 
 ## 👤 Author
 
-Generated for Antigravity AI evaluation.
+Nikshitha
+
